@@ -50,3 +50,12 @@ footer{color:var(--muted);font-size:13px;padding:30px 0;text-align:center}
 .note .callout{background:#eef4f0;border-left:3px solid var(--accent);border-radius:6px;padding:8px 12px;margin:10px 0}
 .note .warn{background:#fff7ed;border:1px solid #f3d8a8;color:#7a4f12;border-radius:8px;padding:8px 12px;margin:10px 0}
 .note code{background:#eef2ec;padding:1px 5px;border-radius:4px;font-size:13px}
+.combo{display:flex;gap:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;background:#fff}
+.combo .cph{flex:0 0 160px;background:#dde3dc center/cover no-repeat}
+.combo .cbody{padding:10px 14px}
+.combo h4{margin:0 0 4px;font-size:17px}
+.combo p{margin:3px 0;font-size:14px}
+.combo .cadd{color:var(--muted)}
+.combo .crate{color:#8a6314;font-weight:600}
+.combo .clinks a{margin-right:12px;font-size:14px;white-space:nowrap}
+@media(max-width:560px){.combo{flex-direction:column}.combo .cph{flex:0 0 170px;height:170px}}
